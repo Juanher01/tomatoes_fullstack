@@ -1,0 +1,6 @@
+[submodule "tomatoes_frontend"]
+	path = tomatoes_frontend
+	url = https://github.com/Juanher01/tomatoes_frontend.git
+[submodule "tomatoes_backend"]
+	path = tomatoes_backend
+	url = https://github.com/Juanher01/tomatoes_backend.git
